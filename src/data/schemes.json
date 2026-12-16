@@ -1,0 +1,498 @@
+[
+  {
+    "id": "pm-kisan",
+    "categoryId": "farming",
+    "rules": {
+      "has_bank": ["yes"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook"],
+    "en": {
+      "name": "PM-KISAN Samman Nidhi",
+      "benefit": "Rs. 6,000 / year",
+      "summary": "Sent directly to your bank account in 3 installments",
+      "whyMatch": "Your answers show an active bank account and Aadhaar card for direct transfer.",
+      "whyNot": "PM-KISAN requires both an Aadhaar card and an active bank account.",
+      "formTitle": "PM-KISAN Application",
+      "steps": [
+        "Keep your Aadhaar card and Bank Passbook ready.",
+        "Confirm your mobile number with the SMS OTP.",
+        "Submit your form or take the papers to your nearest CSC."
+      ]
+    },
+    "hi": {
+      "name": "PM-KISAN सम्मान निधि",
+      "benefit": "₹6,000 / वर्ष",
+      "summary": "साल में 3 किश्तों में सीधे आपके बैंक खाते में",
+      "whyMatch": "आपके जवाब के अनुसार आपके पास आधार कार्ड और सक्रिय बैंक खाता है।",
+      "whyNot": "PM-KISAN के लिए आधार कार्ड और बैंक खाता दोनों ज़रूरी हैं।",
+      "formTitle": "PM-KISAN आवेदन",
+      "steps": [
+        "अपना आधार कार्ड और बैंक पासबुक तैयार रखें।",
+        "SMS OTP से अपना मोबाइल नंबर सत्यापित करें।",
+        "फॉर्म जमा करें या नज़दीकी CSC केंद्र में कागज़ दिखाएं।"
+      ]
+    }
+  },
+  {
+    "id": "fasal-bima",
+    "categoryId": "farming",
+    "rules": {
+      "crop_insurance": ["yes"],
+      "has_bank": ["yes"],
+      "sowing_season_confirmed": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook"],
+    "en": {
+      "name": "Fasal Bima Yojana",
+      "benefit": "Crop damage protection cover",
+      "summary": "Covers crop loss from flood, drought, or hailstorm",
+      "whyMatch": "You opted for crop insurance and have a bank account; confirm crop season at your CSC or bank.",
+      "whyNot": "You selected that you do not want crop insurance or lack a bank account.",
+      "formTitle": "Fasal Bima Form",
+      "steps": [
+        "Pick the current Kharif or Rabi crop season.",
+        "Share your land survey number and Aadhaar.",
+        "Pay the small farmer share before the seasonal cutoff date."
+      ]
+    },
+    "hi": {
+      "name": "फसल बीमा योजना",
+      "benefit": "फसल नुकसान सुरक्षा कवच",
+      "summary": "बाढ़, सूखा और ओलावृष्टि से फसल नुकसान की भरपाई",
+      "whyMatch": "आपने फसल बीमा चुना है और आपका बैंक खाता है; बुवाई का मौसम बैंक या CSC पर दर्ज करें।",
+      "whyNot": "आपने फसल बीमा नहीं चुना है या बैंक खाता उपलब्ध नहीं है।",
+      "formTitle": "फसल बीमा फॉर्म",
+      "steps": [
+        "वर्तमान खरीफ या रबी फसल का मौसम चुनें।",
+        "अपना खसरा/सर्वे नंबर और आधार विवरण दें।",
+        "अंतिम तिथि से पहले किसान हिस्सा प्रीमियम जमा करें।"
+      ]
+    }
+  },
+  {
+    "id": "kcc",
+    "categoryId": "farming",
+    "rules": {
+      "has_bank": ["yes"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook", "land-record"],
+    "en": {
+      "name": "Kisan Credit Card (KCC)",
+      "benefit": "Low-interest farm loan",
+      "summary": "Crop loan up to Rs. 3 Lakh at 4% effective interest",
+      "whyMatch": "Your bank and Aadhaar details match; add your Land Record (Khatauni) paper to complete.",
+      "whyNot": "KCC requires both an active bank account and an Aadhaar card.",
+      "formTitle": "Kisan Credit Card Form",
+      "steps": [
+        "Collect a copy of your Land Record (Khatauni) from Lekhpal or CSC.",
+        "Fill the KCC request form with your bank passbook.",
+        "Submit at your bank branch for credit limit verification."
+      ]
+    },
+    "hi": {
+      "name": "किसान क्रेडिट कार्ड (KCC)",
+      "benefit": "कम ब्याज पर खेती कर्ज़",
+      "summary": "4% प्रभावी ब्याज पर ₹3 लाख तक का कृषि ऋण",
+      "whyMatch": "आपका बैंक और आधार विवरण मेल खाता है; खतौनी का कागज़ जोड़कर आवेदन पूरा करें।",
+      "whyNot": "KCC के लिए बैंक खाता और आधार कार्ड दोनों आवश्यक हैं।",
+      "formTitle": "किसान क्रेडिट कार्ड फॉर्म",
+      "steps": [
+        "लेखपाल या CSC से अपनी खतौनी की नकल प्राप्त करें।",
+        "बैंक पासबुक के साथ KCC आवेदन फॉर्म भरें।",
+        "क्रेडिट सीमा जांच के लिए अपनी बैंक शाखा में जमा करें।"
+      ]
+    }
+  },
+  {
+    "id": "small-farmer-bonus",
+    "categoryId": "farming",
+    "rules": {
+      "land_size": ["lt_2_5", "2_5_to_5"],
+      "state": ["karnataka", "uttar_pradesh", "maharashtra"],
+      "has_bank": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook"],
+    "en": {
+      "name": "State Small-Farmer Input Grant",
+      "benefit": "Rs. 4,000 seed & fertilizer grant",
+      "summary": "Seasonal seed and fertilizer subsidy for small and marginal farmers up to 5 acres",
+      "whyMatch": "Applies to farms up to 5 acres in Karnataka, Uttar Pradesh, and Maharashtra.",
+      "whyNot": "This grant applies only to farms up to 5 acres in Karnataka, Uttar Pradesh, or Maharashtra.",
+      "formTitle": "Input Grant Form",
+      "steps": [
+        "Verify your farm size is 5 acres or less.",
+        "Confirm your state farmer ID with Aadhaar.",
+        "Submit before sowing begins for direct bank credit."
+      ]
+    },
+    "hi": {
+      "name": "राज्य लघु किसान बीज सहायता",
+      "benefit": "₹4,000 बीज व खाद सहायता",
+      "summary": "5 एकड़ तक ज़मीन वाले छोटे किसानों के लिए मौसमी बीज और खाद अनुदान",
+      "whyMatch": "यह सहायता कर्नाटक, उत्तर प्रदेश और महाराष्ट्र में 5 एकड़ तक की खेती पर लागू है।",
+      "whyNot": "यह अनुदान केवल कर्नाटक, उत्तर प्रदेश या महाराष्ट्र में 5 एकड़ तक की ज़मीन के लिए है।",
+      "formTitle": "बीज सहायता फॉर्म",
+      "steps": [
+        "सुनिश्चित करें कि आपकी ज़मीन 5 एकड़ या उससे कम है।",
+        "आधार से अपनी राज्य किसान आईडी की पुष्टि करें।",
+        "सीधे बैंक खाते में राशि के लिए बुवाई से पहले जमा करें।"
+      ]
+    }
+  },
+  {
+    "id": "up-scholarship",
+    "categoryId": "exam",
+    "rules": {
+      "income_band": ["lt_2_5l"],
+      "has_bank": ["yes"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook", "income-cert"],
+    "en": {
+      "name": "Post-Matric Scholarship",
+      "benefit": "Up to Rs. 15,000 / year",
+      "summary": "Tuition fee refund and study allowance sent to your bank",
+      "whyMatch": "Your family income band, bank account, and Aadhaar meet the scholarship rules.",
+      "whyNot": "Requires yearly family income below Rs. 2.5 Lakh, bank account, and Aadhaar.",
+      "formTitle": "Scholarship Application",
+      "steps": [
+        "Get your Income Certificate from the nearest CSC.",
+        "Enter your school or college roll number.",
+        "Verify with Aadhaar OTP and submit before the deadline."
+      ]
+    },
+    "hi": {
+      "name": "पोस्ट-मैट्रिक छात्रवृत्ति",
+      "benefit": "₹15,000 / वर्ष तक",
+      "summary": "फीस वापसी और पढ़ाई भत्ता सीधे बैंक खाते में",
+      "whyMatch": "आपकी पारिवारिक आय, बैंक खाता और आधार छात्रवृत्ति नियमों के अनुरूप हैं।",
+      "whyNot": "इसके लिए ₹2.5 लाख से कम आय, बैंक खाता और आधार ज़रूरी है।",
+      "formTitle": "छात्रवृत्ति आवेदन",
+      "steps": [
+        "नज़दीकी CSC से अपना आय प्रमाण पत्र बनवाएं।",
+        "अपना स्कूल या कॉलेज रोल नंबर दर्ज करें।",
+        "आधार OTP से सत्यापित करके अंतिम तिथि से पहले जमा करें।"
+      ]
+    }
+  },
+  {
+    "id": "ssc-fee-waiver",
+    "categoryId": "exam",
+    "rules": {
+      "age_group": ["18_to_35"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar"],
+    "en": {
+      "name": "SSC Exam Fee Waiver",
+      "benefit": "Zero exam application fee",
+      "summary": "Central clerical recruitment exam form with fee exemption",
+      "whyMatch": "Your age group (18–35) and Aadhaar meet the basic recruitment rules.",
+      "whyNot": "Requires age between 18 and 35 years and an Aadhaar card.",
+      "formTitle": "SSC Exam Form",
+      "steps": [
+        "Check the exam fee deadline in My tasks.",
+        "Keep a passport photo and Aadhaar ready.",
+        "Complete one-time registration and submit online."
+      ]
+    },
+    "hi": {
+      "name": "SSC परीक्षा शुल्क छूट",
+      "benefit": "निःशुल्क परीक्षा फॉर्म आवेदन",
+      "summary": "केंद्रीय क्लर्क भर्ती परीक्षा बिना आवेदन शुल्क के",
+      "whyMatch": "आपकी आयु (18–35 वर्ष) और आधार कार्ड भर्ती नियमों के अनुरूप हैं।",
+      "whyNot": "इसके लिए उम्र 18 से 35 वर्ष और आधार कार्ड ज़रूरी है।",
+      "formTitle": "SSC परीक्षा फॉर्म",
+      "steps": [
+        "मेरे काम में परीक्षा शुल्क की अंतिम तिथि देखें।",
+        "पासपोर्ट फोटो और आधार कार्ड तैयार रखें।",
+        "पंजीकरण पूरा करके फॉर्म ऑनलाइन जमा करें।"
+      ]
+    }
+  },
+  {
+    "id": "pmsby",
+    "categoryId": "insurance",
+    "rules": {
+      "age_group": ["18_to_50", "51_to_70"],
+      "has_bank": ["yes"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook"],
+    "en": {
+      "name": "PM Suraksha Bima (PMSBY)",
+      "benefit": "Rs. 2 Lakh cover · Rs. 20/yr",
+      "summary": "Accident protection linked directly to your savings account",
+      "whyMatch": "Your age, bank account, and Aadhaar meet the PMSBY rules.",
+      "whyNot": "Requires age 18–70, an active bank account, and Aadhaar.",
+      "formTitle": "PMSBY Insurance Form",
+      "steps": [
+        "Keep Rs. 20 balance in your savings bank account.",
+        "Add one family nominee name.",
+        "Confirm consent with your bank or through this form."
+      ]
+    },
+    "hi": {
+      "name": "PM सुरक्षा बीमा योजना",
+      "benefit": "₹2 लाख कवर · ₹20/साल",
+      "summary": "बैंक खाते से जुड़ा किफायती दुर्घटना बीमा",
+      "whyMatch": "आपकी उम्र, बैंक खाता और आधार PMSBY नियमों के अनुरूप हैं।",
+      "whyNot": "इसके लिए उम्र 18–70 वर्ष, बैंक खाता और आधार ज़रूरी है।",
+      "formTitle": "PMSBY बीमा फॉर्म",
+      "steps": [
+        "अपने बचत खाते में कम से कम ₹20 बैलेंस रखें।",
+        "परिवार के किसी एक नॉमिनी का नाम जोड़ें।",
+        "बैंक या इस फॉर्म के ज़रिए सहमति दर्ज करें।"
+      ]
+    }
+  },
+  {
+    "id": "lic-verify",
+    "categoryId": "insurance",
+    "rules": {
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "lic-bond"],
+    "en": {
+      "name": "LIC Policy Bond Verification",
+      "benefit": "Keep family policy active",
+      "summary": "Verify your LIC Policy Bond and update nominee before due date",
+      "whyMatch": "Your Aadhaar is ready; upload or show your LIC Policy Bond.",
+      "whyNot": "Requires Aadhaar verification to update your LIC policy details.",
+      "formTitle": "LIC Verification Form",
+      "steps": [
+        "Locate your original LIC Policy Bond paper.",
+        "Check the policy number and due date.",
+        "Submit KYC verification with Aadhaar."
+      ]
+    },
+    "hi": {
+      "name": "LIC पॉलिसी बॉन्ड जांच",
+      "benefit": "परिवार की पॉलिसी चालू रखें",
+      "summary": "अंतिम तिथि से पहले पॉलिसी बॉन्ड जांचें और नॉमिनी अपडेट करें",
+      "whyMatch": "आपका आधार तैयार है; LIC पॉलिसी बॉन्ड जोड़कर जांच पूरी करें।",
+      "whyNot": "LIC पॉलिसी जांच के लिए आधार कार्ड आवश्यक है।",
+      "formTitle": "LIC जांच फॉर्म",
+      "steps": [
+        "अपना मूल LIC पॉलिसी बॉन्ड कागज़ ढूँढें।",
+        "पॉलिसी नंबर और अंतिम तिथि जांचें।",
+        "आधार के साथ KYC सत्यापन जमा करें।"
+      ]
+    }
+  },
+  {
+    "id": "ignoaps",
+    "categoryId": "pension",
+    "rules": {
+      "age_group": ["60_plus"],
+      "income_band": ["lt_2l"],
+      "has_bank": ["yes"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook", "income-cert"],
+    "en": {
+      "name": "Old Age Pension (IGNOAPS)",
+      "benefit": "Rs. 1,000 / month",
+      "summary": "Monthly senior citizen pension sent straight to your bank",
+      "whyMatch": "Matches 60+ age, income band, bank account, and Aadhaar rules.",
+      "whyNot": "Requires age 60+, income below Rs. 2 Lakh, bank account, and Aadhaar.",
+      "formTitle": "Senior Pension Form",
+      "steps": [
+        "Keep Aadhaar, Bank Passbook, and Income Certificate ready.",
+        "Fill your basic details and verify OTP.",
+        "Complete verification at Gram Panchayat or CSC."
+      ]
+    },
+    "hi": {
+      "name": "वृद्धावस्था पेंशन योजना",
+      "benefit": "₹1,000 / माह",
+      "summary": "वरिष्ठ नागरिकों के बैंक खाते में सीधी मासिक पेंशन",
+      "whyMatch": "60+ उम्र, आय, बैंक खाता और आधार सभी नियमों से मेल खाते हैं।",
+      "whyNot": "इसके लिए उम्र 60+, आय ₹2 लाख से कम, बैंक खाता और आधार ज़रूरी है।",
+      "formTitle": "वृद्धावस्था पेंशन फॉर्म",
+      "steps": [
+        "आधार, बैंक पासबुक और आय प्रमाण पत्र तैयार रखें।",
+        "अपनी जानकारी भरें और OTP से पुष्टि करें।",
+        "ग्राम पंचायत या CSC पर सत्यापन पूरा करें।"
+      ]
+    }
+  },
+  {
+    "id": "atal-pension",
+    "categoryId": "pension",
+    "rules": {
+      "age_group": ["18_to_40"],
+      "has_bank": ["yes"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook"],
+    "en": {
+      "name": "Atal Pension Yojana (APY)",
+      "benefit": "Rs. 1,000–5,000 / month",
+      "summary": "Guaranteed monthly pension after age 60",
+      "whyMatch": "Age 18–40 with bank account and Aadhaar meets APY rules.",
+      "whyNot": "APY enrollment is open only for ages 18 to 40 with a bank account.",
+      "formTitle": "Atal Pension Form",
+      "steps": [
+        "Choose your monthly pension goal (Rs. 1,000 to Rs. 5,000).",
+        "Link your savings account for auto-debit.",
+        "Confirm your family nominee."
+      ]
+    },
+    "hi": {
+      "name": "अटल पेंशन योजना (APY)",
+      "benefit": "₹1,000–5,000 / माह",
+      "summary": "60 साल की उम्र के बाद पक्की मासिक पेंशन",
+      "whyMatch": "18–40 वर्ष आयु, बैंक खाता और आधार APY नियमों के अनुरूप हैं।",
+      "whyNot": "APY में केवल 18 से 40 वर्ष की आयु और बैंक खाते वाले जुड़ सकते हैं।",
+      "formTitle": "अटल पेंशन फॉर्म",
+      "steps": [
+        "अपनी मासिक पेंशन राशि (₹1,000 से ₹5,000) चुनें।",
+        "ऑटो-डेबिट के लिए बचत खाता जोड़ें।",
+        "परिवार के नॉमिनी की पुष्टि करें।"
+      ]
+    }
+  },
+  {
+    "id": "mgnrega",
+    "categoryId": "jobs",
+    "rules": {
+      "age_group": ["18_to_35", "36_to_60"],
+      "has_bank": ["yes"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook"],
+    "en": {
+      "name": "MGNREGA Job Card",
+      "benefit": "100 days guaranteed work",
+      "summary": "Local wage work within 5 km of your village",
+      "whyMatch": "Adult household members (18+) with bank and Aadhaar match Job Card rules.",
+      "whyNot": "Requires age 18+, bank account, and Aadhaar.",
+      "formTitle": "MGNREGA Job Card Form",
+      "steps": [
+        "Keep Aadhaar and Bank Passbook ready.",
+        "Submit household details to Gram Panchayat.",
+        "Collect your free Job Card within 15 days."
+      ]
+    },
+    "hi": {
+      "name": "मनरेगा जॉब कार्ड",
+      "benefit": "100 दिन पक्का रोज़गार",
+      "summary": "गांव के 5 किमी के अंदर काम और बैंक में मजदूरी",
+      "whyMatch": "18+ उम्र, बैंक खाता और आधार जॉब कार्ड नियमों से मेल खाते हैं।",
+      "whyNot": "इसके लिए 18+ उम्र, बैंक खाता और आधार आवश्यक है।",
+      "formTitle": "मनरेगा जॉब कार्ड फॉर्म",
+      "steps": [
+        "आधार और बैंक पासबुक तैयार रखें।",
+        "ग्राम पंचायत में परिवार का विवरण जमा करें।",
+        "15 दिनों के अंदर अपना मुफ्त जॉब कार्ड प्राप्त करें।"
+      ]
+    }
+  },
+  {
+    "id": "pmkvy",
+    "categoryId": "jobs",
+    "rules": {
+      "age_group": ["18_to_35"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "income-cert"],
+    "en": {
+      "name": "PM Kaushal Vikas (PMKVY)",
+      "benefit": "Free skill training + certificate",
+      "summary": "Free job-ready training classes at nearby skill centers",
+      "whyMatch": "Matches youth age 18–35 and Aadhaar rules.",
+      "whyNot": "Requires age 18 to 35 and an Aadhaar card.",
+      "formTitle": "Skill Training Form",
+      "steps": [
+        "Pick a trade (electrical, tailoring, solar, or computer).",
+        "Verify Aadhaar and Income Certificate.",
+        "Attend batch orientation at the nearest skill center."
+      ]
+    },
+    "hi": {
+      "name": "PM कौशल विकास योजना",
+      "benefit": "मुफ्त प्रशिक्षण + प्रमाण पत्र",
+      "summary": "नज़दीकी कौशल केंद्र पर मुफ्त रोज़गार प्रशिक्षण",
+      "whyMatch": "18–35 वर्ष आयु और आधार कार्ड नियमों से मेल खाते हैं।",
+      "whyNot": "इसके लिए 18 से 35 वर्ष आयु और आधार कार्ड ज़रूरी है।",
+      "formTitle": "कौशल प्रशिक्षण फॉर्म",
+      "steps": [
+        "अपना पसंदीदा काम चुनें (बिजली, सिलाई, सोलर या कंप्यूटर)।",
+        "आधार और आय प्रमाण पत्र सत्यापित करें।",
+        "नज़दीकी कौशल केंद्र में बैच शुरू करें।"
+      ]
+    }
+  },
+  {
+    "id": "ayushman",
+    "categoryId": "health",
+    "rules": {
+      "income_band": ["lt_2_5l"],
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar", "passbook"],
+    "en": {
+      "name": "Ayushman Bharat PM-JAY",
+      "benefit": "Rs. 5 Lakh / year free care",
+      "summary": "Cashless hospital treatment across listed hospitals",
+      "whyMatch": "Your income band and Aadhaar match PM-JAY family health cover rules.",
+      "whyNot": "Requires income below Rs. 2.5 Lakh and an Aadhaar card.",
+      "formTitle": "Ayushman Card Form",
+      "steps": [
+        "Check family name in the beneficiary list with Aadhaar.",
+        "Complete biometric e-KYC at CSC or hospital desk.",
+        "Download your Ayushman Golden Card."
+      ]
+    },
+    "hi": {
+      "name": "आयुष्मान भारत योजना",
+      "benefit": "₹5 लाख / वर्ष मुफ्त इलाज",
+      "summary": "सूचीबद्ध अस्पतालों में बिना पैसे दिए सालाना इलाज",
+      "whyMatch": "आपकी आय और आधार परिवार स्वास्थ्य कवच नियमों से मेल खाते हैं।",
+      "whyNot": "इसके लिए आय ₹2.5 लाख से कम और आधार कार्ड ज़रूरी है।",
+      "formTitle": "आयुष्मान कार्ड फॉर्म",
+      "steps": [
+        "आधार से लाभार्थी सूची में परिवार का नाम जांचें।",
+        "CSC या अस्पताल डेस्क पर e-KYC पूरा करें।",
+        "अपना आयुष्मान गोल्डन कार्ड डाउनलोड करें।"
+      ]
+    }
+  },
+  {
+    "id": "janaushadhi",
+    "categoryId": "health",
+    "rules": {
+      "has_aadhaar": ["yes"]
+    },
+    "requiredDocIds": ["aadhaar"],
+    "en": {
+      "name": "Jan Aushadhi Kendra",
+      "benefit": "50–90% off medicines",
+      "summary": "Quality generic medicines at government-approved low prices",
+      "whyMatch": "Available to every citizen with a doctor prescription.",
+      "whyNot": "Requires an Aadhaar or valid ID for chronic medicine refills.",
+      "formTitle": "Medicine Support Form",
+      "steps": [
+        "Carry a valid doctor prescription.",
+        "Visit the nearest Jan Aushadhi Kendra.",
+        "Save receipts for regular monthly refills."
+      ]
+    },
+    "hi": {
+      "name": "जन औषधि केंद्र",
+      "benefit": "दवाइयों पर 50–90% छूट",
+      "summary": "सरकारी प्रमाणित सस्ती और गुणवत्तापूर्ण दवाइयाँ",
+      "whyMatch": "डॉक्टर की पर्ची के साथ सभी नागरिकों के लिए उपलब्ध।",
+      "whyNot": "नियमित दवाइयों के लिए आधार या पहचान पत्र आवश्यक है।",
+      "formTitle": "दवा सहायता फॉर्म",
+      "steps": [
+        "डॉक्टर की वैध पर्ची साथ रखें।",
+        "नज़दीकी जन औषधि केंद्र पर जाएं।",
+        "मासिक दवाइयों के लिए रसीद संभाल कर रखें।"
+      ]
+    }
+  }
+]

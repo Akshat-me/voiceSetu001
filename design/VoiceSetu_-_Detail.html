@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoiceSetu - Detail</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8d5f5636e7d3d708===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'status-match': '#146C2E',
+        'status-match-container': '#E6F4EA',
+        'on-status-match-container': '#0D4D20',
+        'status-partial': '#8A5300',
+        'status-partial-container': '#FEF3C7',
+        'on-status-partial-container': '#6B3F00',
+        'status-paper': '#B43E00',
+        'status-paper-container': '#FFEDD5',
+        'on-status-paper-container': '#7C2D12',
+        'light-primary': '#002757',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F3D7A',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#3A4760',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D7E2FF',
+        'light-on-secondary-container': '#001B3F',
+        'light-tertiary': '#733507',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE5',
+        'light-on-tertiary-container': '#532200',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1A1B20',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E2E2E8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F6FA',
+        'light-surface-container': '#EAEEF5',
+        'light-surface-container-high': '#DFE5F0',
+        'light-surface-container-highest': '#D5DCEB',
+        'light-on-surface': '#1A1B20',
+        'light-surface-variant': '#DFE2EE',
+        'light-on-surface-variant': '#2D3039',
+        'light-outline': '#5B5E68',
+        'light-outline-variant': '#B8C0D0',
+        'light-inverse-surface': '#2F3035',
+        'light-inverse-on-surface': '#F1F0F6',
+        'light-inverse-primary': '#ABC7FF',
+        'dark-primary': '#ABC7FF',
+        'dark-on-primary': '#002F66',
+        'dark-primary-container': '#0F3D7A',
+        'dark-on-primary-container': '#D7E2FF',
+        'dark-secondary': '#BAC7E5',
+        'dark-on-secondary': '#243048',
+        'dark-secondary-container': '#3A4760',
+        'dark-on-secondary-container': '#D7E2FF',
+        'dark-tertiary': '#FFB68C',
+        'dark-on-tertiary': '#532200',
+        'dark-tertiary-container': '#682D00',
+        'dark-on-tertiary-container': '#FFDBC9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121317',
+        'dark-on-background': '#E2E2E8',
+        'dark-surface': '#121317',
+        'dark-surface-dim': '#121317',
+        'dark-surface-bright': '#38393E',
+        'dark-surface-container-lowest': '#0C0E12',
+        'dark-surface-container-low': '#1A1B20',
+        'dark-surface-container': '#1E2024',
+        'dark-surface-container-high': '#282A2E',
+        'dark-surface-container-highest': '#333539',
+        'dark-on-surface': '#E2E2E8',
+        'dark-surface-variant': '#434750',
+        'dark-on-surface-variant': '#C3C6D2',
+        'dark-outline': '#8D909B',
+        'dark-outline-variant': '#434750',
+        'dark-inverse-surface': '#E2E2E8',
+        'dark-inverse-on-surface': '#2F3035',
+        'dark-inverse-primary': '#385E9D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        '3xl': '32px',
+        'touch-min': '56px',
+        'mic-btn': '76px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '2px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: "Instrument Sans", "Noto Sans Devanagari", sans-serif; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background">
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-2xl">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b-2 border-light-outline-variant px-lg py-md flex items-center justify-between gap-md">
+      <a href="../results/Results.html" aria-label="Go back" class="min-h-touch-min min-w-touch-min rounded-full bg-light-surface-container-low border-2 border-light-outline-variant text-light-primary inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+      </a>
+
+      <span class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg" data-en="Scheme details" data-hi="योजना विवरण">Scheme details</span>
+
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Listen to details" class="min-h-touch-min min-w-touch-min rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-light-primary inline-flex items-center justify-center">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">volume_up</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-lg pt-xl flex flex-col gap-xl">
+      <!-- Scheme Name + Benefit Amount in Big Text -->
+      <section class="rounded-lg bg-light-primary text-light-on-primary p-xl flex flex-col gap-sm">
+        <h1 class="font-headline text-headline-lg text-light-on-primary" data-design-text-token="headline-lg">PM-KISAN Samman Nidhi</h1>
+        <p class="font-display text-display-lg text-light-on-primary tabular-nums" data-design-text-token="display-lg">Rs. 6,000 / year</p>
+        <p class="font-body text-body-lg text-light-secondary-container" data-design-text-token="body-lg">Sent directly to your bank account in 3 parts</p>
+      </section>
+
+      <!-- Why you match -->
+      <section data-component-id="card-match" data-component-type="card" data-component-variant="filled" class="rounded-lg bg-status-match-container border-2 border-status-match p-lg flex flex-col gap-sm">
+        <div class="flex items-center justify-between gap-sm">
+          <h2 class="font-title text-title-lg text-on-status-match-container flex items-center gap-sm" data-design-text-token="title-lg">
+            <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+            <span data-en="Why you match" data-hi="आप क्यों पात्र हैं">Why you match</span>
+          </h2>
+          <span class="material-symbols-outlined text-headline-md text-on-status-match-container" aria-hidden="true">volume_up</span>
+        </div>
+        <p class="font-body text-body-lg text-on-status-match-container" data-design-text-token="body-lg">You own farmland in your family&#39;s name and have an active bank account.</p>
+      </section>
+
+      <!-- Checklist of Papers Needed with Tick or Cross -->
+      <section class="flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md" data-en="Papers needed" data-hi="जरूरी कागज़">Papers needed</h2>
+          <a href="../documents/Documents.html" class="font-label text-label-lg text-light-primary underline" data-design-text-token="label-lg">View all</a>
+        </div>
+
+        <ul class="flex flex-col gap-md">
+          <li class="min-h-touch-min rounded-lg bg-light-surface border-2 border-light-outline-variant p-lg flex items-center justify-between gap-md">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-headline-lg text-status-match" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Ready">check_circle</span>
+              <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Aadhaar Card</span>
+            </div>
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">volume_up</span>
+          </li>
+
+          <li class="min-h-touch-min rounded-lg bg-light-surface border-2 border-light-outline-variant p-lg flex items-center justify-between gap-md">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-headline-lg text-status-match" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Ready">check_circle</span>
+              <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Bank Passbook</span>
+            </div>
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">volume_up</span>
+          </li>
+
+          <li class="min-h-touch-min rounded-lg bg-light-surface border-2 border-status-paper p-lg flex items-center justify-between gap-md">
+            <div class="flex items-center gap-md">
+              <span class="material-symbols-outlined text-headline-lg text-status-paper" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Missing">cancel</span>
+              <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Land Record (Khatauni)</span>
+            </div>
+            <span class="material-symbols-outlined text-headline-md text-light-primary" aria-hidden="true">volume_up</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Big CTA Button -->
+      <div class="pt-md">
+        <a href="../fill-form/FillForm.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="min-h-touch-min w-full px-2xl py-lg rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center justify-center gap-md hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">edit_document</span>
+          <span data-design-text-token="label-lg" data-en="Fill the form with me" data-hi="मेरे साथ फॉर्म भरें">Fill the form with me</span>
+        </a>
+      </div>
+    </main>
+
+  </div>
+
+
+</body></html>

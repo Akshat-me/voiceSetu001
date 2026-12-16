@@ -1,0 +1,370 @@
+{
+  "farming": [
+    {
+      "id": "land_size",
+      "prompt": {
+        "en": "How much farmland does your family have?",
+        "hi": "आपके परिवार के पास कितनी खेती की ज़मीन है?"
+      },
+      "options": [
+        {
+          "id": "lt_2_5",
+          "icon": "grass",
+          "tone": "match",
+          "label": { "en": "Less than 2.5 acres", "hi": "2.5 एकड़ से कम" },
+          "keywords": ["less", "small", "2.5", "under", "कम", "छोटी"]
+        },
+        {
+          "id": "2_5_to_5",
+          "icon": "agriculture",
+          "tone": "primary",
+          "label": { "en": "2.5 to 5 acres", "hi": "2.5 से 5 एकड़" },
+          "keywords": ["2.5 to 5", "medium", "five", "पांच", "से"]
+        },
+        {
+          "id": "gt_5",
+          "icon": "landscape",
+          "tone": "neutral",
+          "label": { "en": "More than 5 acres", "hi": "5 एकड़ से ज़्यादा" },
+          "keywords": ["more", "greater", "above", "large", "ज़्यादा", "बड़ी"]
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "prompt": {
+        "en": "Which state do you live in?",
+        "hi": "आप किस राज्य में रहते हैं?"
+      },
+      "options": [
+        {
+          "id": "karnataka",
+          "icon": "location_on",
+          "tone": "primary",
+          "label": { "en": "Karnataka", "hi": "कर्नाटक" },
+          "keywords": ["karnataka", "bengaluru", "कर्नाटक"]
+        },
+        {
+          "id": "uttar_pradesh",
+          "icon": "location_on",
+          "tone": "primary",
+          "label": { "en": "Uttar Pradesh", "hi": "उत्तर प्रदेश" },
+          "keywords": ["uttar pradesh", "up", "lucknow", "उत्तर प्रदेश", "यूपी"]
+        },
+        {
+          "id": "maharashtra",
+          "icon": "location_on",
+          "tone": "primary",
+          "label": { "en": "Maharashtra", "hi": "महाराष्ट्र" },
+          "keywords": ["maharashtra", "pune", "mumbai", "महाराष्ट्र"]
+        },
+        {
+          "id": "other",
+          "icon": "public",
+          "tone": "neutral",
+          "label": { "en": "Other state", "hi": "अन्य राज्य" },
+          "keywords": ["other", "else", "अन्य", "दूसरा"]
+        }
+      ]
+    },
+    {
+      "id": "has_bank",
+      "prompt": {
+        "en": "Do you have a bank account in your name?",
+        "hi": "क्या आपके नाम पर बैंक खाता है?"
+      },
+      "options": [
+        {
+          "id": "yes",
+          "icon": "account_balance",
+          "tone": "match",
+          "label": { "en": "Yes, I have one", "hi": "हाँ, बैंक खाता है" },
+          "keywords": ["yes", "have", "bank", "हाँ", "है"]
+        },
+        {
+          "id": "no",
+          "icon": "link_off",
+          "tone": "neutral",
+          "label": { "en": "No bank account", "hi": "नहीं, खाता नहीं है" },
+          "keywords": ["no", "don't", "none", "नहीं"]
+        }
+      ]
+    },
+    {
+      "id": "has_aadhaar",
+      "prompt": {
+        "en": "Do you have an Aadhaar card?",
+        "hi": "क्या आपके पास आधार कार्ड है?"
+      },
+      "options": [
+        {
+          "id": "yes",
+          "icon": "badge",
+          "tone": "match",
+          "label": { "en": "Yes, I have Aadhaar", "hi": "हाँ, आधार कार्ड है" },
+          "keywords": ["yes", "aadhaar", "have", "हाँ", "आधार"]
+        },
+        {
+          "id": "no",
+          "icon": "cancel",
+          "tone": "neutral",
+          "label": { "en": "No Aadhaar yet", "hi": "नहीं, अभी नहीं है" },
+          "keywords": ["no", "none", "नहीं"]
+        }
+      ]
+    },
+    {
+      "id": "crop_insurance",
+      "prompt": {
+        "en": "Do you want crop insurance protection?",
+        "hi": "क्या आपको फसल बीमा सुरक्षा चाहिए?"
+      },
+      "options": [
+        {
+          "id": "yes",
+          "icon": "spa",
+          "tone": "match",
+          "label": { "en": "Yes, I want crop cover", "hi": "हाँ, फसल बीमा चाहिए" },
+          "keywords": ["yes", "want", "insurance", "crop", "हाँ", "चाहिए"]
+        },
+        {
+          "id": "no",
+          "icon": "block",
+          "tone": "neutral",
+          "label": { "en": "No, not right now", "hi": "नहीं, अभी नहीं" },
+          "keywords": ["no", "not", "नहीं"]
+        }
+      ]
+    }
+  ],
+  "exam": [
+    {
+      "id": "age_group",
+      "prompt": { "en": "What is your age group?", "hi": "आपकी उम्र किस वर्ग में है?" },
+      "options": [
+        { "id": "under_18", "icon": "school", "tone": "primary", "label": { "en": "Under 18 years", "hi": "18 वर्ष से कम" }, "keywords": ["under 18", "school", "कम"] },
+        { "id": "18_to_35", "icon": "person", "tone": "match", "label": { "en": "18 to 35 years", "hi": "18 से 35 वर्ष" }, "keywords": ["18", "35", "young"] },
+        { "id": "above_35", "icon": "groups", "tone": "neutral", "label": { "en": "Above 35 years", "hi": "35 वर्ष से अधिक" }, "keywords": ["above", "35", "अधिक"] }
+      ]
+    },
+    {
+      "id": "state",
+      "prompt": { "en": "Which state do you live in?", "hi": "आप किस राज्य में रहते हैं?" },
+      "options": [
+        { "id": "karnataka", "icon": "location_on", "tone": "primary", "label": { "en": "Karnataka", "hi": "कर्नाटक" }, "keywords": ["karnataka", "कर्नाटक"] },
+        { "id": "uttar_pradesh", "icon": "location_on", "tone": "primary", "label": { "en": "Uttar Pradesh", "hi": "उत्तर प्रदेश" }, "keywords": ["uttar pradesh", "up", "उत्तर प्रदेश"] },
+        { "id": "maharashtra", "icon": "location_on", "tone": "primary", "label": { "en": "Maharashtra", "hi": "महाराष्ट्र" }, "keywords": ["maharashtra", "महाराष्ट्र"] },
+        { "id": "other", "icon": "public", "tone": "neutral", "label": { "en": "Other state", "hi": "अन्य राज्य" }, "keywords": ["other", "अन्य"] }
+      ]
+    },
+    {
+      "id": "income_band",
+      "prompt": { "en": "What is your yearly family income?", "hi": "आपके परिवार की सालाना आय कितनी है?" },
+      "options": [
+        { "id": "lt_2_5l", "icon": "savings", "tone": "match", "label": { "en": "Below Rs. 2.5 Lakh", "hi": "₹2.5 लाख से कम" }, "keywords": ["below", "less", "2.5", "कम"] },
+        { "id": "2_5_to_5l", "icon": "payments", "tone": "primary", "label": { "en": "Rs. 2.5 to 5 Lakh", "hi": "₹2.5 से 5 लाख" }, "keywords": ["2.5 to 5", "5 lakh"] },
+        { "id": "gt_5l", "icon": "trending_up", "tone": "neutral", "label": { "en": "Above Rs. 5 Lakh", "hi": "₹5 लाख से ज़्यादा" }, "keywords": ["above", "more", "ज़्यादा"] }
+      ]
+    },
+    {
+      "id": "has_bank",
+      "prompt": { "en": "Do you have a bank account?", "hi": "क्या आपके पास बैंक खाता है?" },
+      "options": [
+        { "id": "yes", "icon": "account_balance", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "link_off", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    },
+    {
+      "id": "has_aadhaar",
+      "prompt": { "en": "Do you have an Aadhaar card?", "hi": "क्या आपके पास आधार कार्ड है?" },
+      "options": [
+        { "id": "yes", "icon": "badge", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "cancel", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    }
+  ],
+  "insurance": [
+    {
+      "id": "age_group",
+      "prompt": { "en": "What is your age group?", "hi": "आपकी उम्र किस वर्ग में है?" },
+      "options": [
+        { "id": "18_to_50", "icon": "person", "tone": "match", "label": { "en": "18 to 50 years", "hi": "18 से 50 वर्ष" }, "keywords": ["18", "50", "adult"] },
+        { "id": "51_to_70", "icon": "elderly", "tone": "primary", "label": { "en": "51 to 70 years", "hi": "51 से 70 वर्ष" }, "keywords": ["51", "70"] },
+        { "id": "other", "icon": "groups", "tone": "neutral", "label": { "en": "Under 18 or 70+", "hi": "18 से कम या 70+" }, "keywords": ["under", "70"] }
+      ]
+    },
+    {
+      "id": "state",
+      "prompt": { "en": "Which state do you live in?", "hi": "आप किस राज्य में रहते हैं?" },
+      "options": [
+        { "id": "karnataka", "icon": "location_on", "tone": "primary", "label": { "en": "Karnataka", "hi": "कर्नाटक" }, "keywords": ["karnataka", "कर्नाटक"] },
+        { "id": "uttar_pradesh", "icon": "location_on", "tone": "primary", "label": { "en": "Uttar Pradesh", "hi": "उत्तर प्रदेश" }, "keywords": ["uttar pradesh", "up", "उत्तर प्रदेश"] },
+        { "id": "maharashtra", "icon": "location_on", "tone": "primary", "label": { "en": "Maharashtra", "hi": "महाराष्ट्र" }, "keywords": ["maharashtra", "महाराष्ट्र"] },
+        { "id": "other", "icon": "public", "tone": "neutral", "label": { "en": "Other state", "hi": "अन्य राज्य" }, "keywords": ["other", "अन्य"] }
+      ]
+    },
+    {
+      "id": "income_band",
+      "prompt": { "en": "What is your yearly family income?", "hi": "आपके परिवार की सालाना आय कितनी है?" },
+      "options": [
+        { "id": "lt_2_5l", "icon": "savings", "tone": "match", "label": { "en": "Below Rs. 2.5 Lakh", "hi": "₹2.5 लाख से कम" }, "keywords": ["below", "2.5", "कम"] },
+        { "id": "2_5_to_5l", "icon": "payments", "tone": "primary", "label": { "en": "Rs. 2.5 to 5 Lakh", "hi": "₹2.5 से 5 लाख" }, "keywords": ["2.5", "5"] },
+        { "id": "gt_5l", "icon": "trending_up", "tone": "neutral", "label": { "en": "Above Rs. 5 Lakh", "hi": "₹5 लाख से ज़्यादा" }, "keywords": ["above", "ज़्यादा"] }
+      ]
+    },
+    {
+      "id": "has_bank",
+      "prompt": { "en": "Do you have a bank account?", "hi": "क्या आपके पास बैंक खाता है?" },
+      "options": [
+        { "id": "yes", "icon": "account_balance", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "link_off", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    },
+    {
+      "id": "has_aadhaar",
+      "prompt": { "en": "Do you have an Aadhaar card?", "hi": "क्या आपके पास आधार कार्ड है?" },
+      "options": [
+        { "id": "yes", "icon": "badge", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "cancel", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    }
+  ],
+  "pension": [
+    {
+      "id": "age_group",
+      "prompt": { "en": "What is your age group?", "hi": "आपकी उम्र किस वर्ग में है?" },
+      "options": [
+        { "id": "60_plus", "icon": "elderly", "tone": "match", "label": { "en": "60 years or older", "hi": "60 वर्ष या अधिक" }, "keywords": ["60", "senior", "older", "अधिक"] },
+        { "id": "18_to_40", "icon": "savings", "tone": "primary", "label": { "en": "18 to 40 years", "hi": "18 से 40 वर्ष" }, "keywords": ["18", "40"] },
+        { "id": "41_to_59", "icon": "person", "tone": "neutral", "label": { "en": "41 to 59 years", "hi": "41 से 59 वर्ष" }, "keywords": ["41", "59"] }
+      ]
+    },
+    {
+      "id": "state",
+      "prompt": { "en": "Which state do you live in?", "hi": "आप किस राज्य में रहते हैं?" },
+      "options": [
+        { "id": "karnataka", "icon": "location_on", "tone": "primary", "label": { "en": "Karnataka", "hi": "कर्नाटक" }, "keywords": ["karnataka", "कर्नाटक"] },
+        { "id": "uttar_pradesh", "icon": "location_on", "tone": "primary", "label": { "en": "Uttar Pradesh", "hi": "उत्तर प्रदेश" }, "keywords": ["uttar pradesh", "up", "उत्तर प्रदेश"] },
+        { "id": "maharashtra", "icon": "location_on", "tone": "primary", "label": { "en": "Maharashtra", "hi": "महाराष्ट्र" }, "keywords": ["maharashtra", "महाराष्ट्र"] },
+        { "id": "other", "icon": "public", "tone": "neutral", "label": { "en": "Other state", "hi": "अन्य राज्य" }, "keywords": ["other", "अन्य"] }
+      ]
+    },
+    {
+      "id": "income_band",
+      "prompt": { "en": "What is your yearly family income?", "hi": "आपके परिवार की सालाना आय कितनी है?" },
+      "options": [
+        { "id": "lt_2l", "icon": "savings", "tone": "match", "label": { "en": "Below Rs. 2 Lakh", "hi": "₹2 लाख से कम" }, "keywords": ["below", "2", "कम"] },
+        { "id": "2_to_5l", "icon": "payments", "tone": "primary", "label": { "en": "Rs. 2 to 5 Lakh", "hi": "₹2 से 5 लाख" }, "keywords": ["2 to 5", "5"] },
+        { "id": "gt_5l", "icon": "trending_up", "tone": "neutral", "label": { "en": "Above Rs. 5 Lakh", "hi": "₹5 लाख से ज़्यादा" }, "keywords": ["above", "ज़्यादा"] }
+      ]
+    },
+    {
+      "id": "has_bank",
+      "prompt": { "en": "Do you have a bank account?", "hi": "क्या आपके पास बैंक खाता है?" },
+      "options": [
+        { "id": "yes", "icon": "account_balance", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "link_off", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    },
+    {
+      "id": "has_aadhaar",
+      "prompt": { "en": "Do you have an Aadhaar card?", "hi": "क्या आपके पास आधार कार्ड है?" },
+      "options": [
+        { "id": "yes", "icon": "badge", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "cancel", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "age_group",
+      "prompt": { "en": "What is your age group?", "hi": "आपकी उम्र किस वर्ग में है?" },
+      "options": [
+        { "id": "18_to_35", "icon": "engineering", "tone": "match", "label": { "en": "18 to 35 years", "hi": "18 से 35 वर्ष" }, "keywords": ["18", "35"] },
+        { "id": "36_to_60", "icon": "work", "tone": "primary", "label": { "en": "36 to 60 years", "hi": "36 से 60 वर्ष" }, "keywords": ["36", "60"] },
+        { "id": "under_18", "icon": "school", "tone": "neutral", "label": { "en": "Under 18 years", "hi": "18 से कम" }, "keywords": ["under", "कम"] }
+      ]
+    },
+    {
+      "id": "state",
+      "prompt": { "en": "Which state do you live in?", "hi": "आप किस राज्य में रहते हैं?" },
+      "options": [
+        { "id": "karnataka", "icon": "location_on", "tone": "primary", "label": { "en": "Karnataka", "hi": "कर्नाटक" }, "keywords": ["karnataka", "कर्नाटक"] },
+        { "id": "uttar_pradesh", "icon": "location_on", "tone": "primary", "label": { "en": "Uttar Pradesh", "hi": "उत्तर प्रदेश" }, "keywords": ["uttar pradesh", "up", "उत्तर प्रदेश"] },
+        { "id": "maharashtra", "icon": "location_on", "tone": "primary", "label": { "en": "Maharashtra", "hi": "महाराष्ट्र" }, "keywords": ["maharashtra", "महाराष्ट्र"] },
+        { "id": "other", "icon": "public", "tone": "neutral", "label": { "en": "Other state", "hi": "अन्य राज्य" }, "keywords": ["other", "अन्य"] }
+      ]
+    },
+    {
+      "id": "income_band",
+      "prompt": { "en": "What is your yearly family income?", "hi": "आपके परिवार की सालाना आय कितनी है?" },
+      "options": [
+        { "id": "lt_2_5l", "icon": "savings", "tone": "match", "label": { "en": "Below Rs. 2.5 Lakh", "hi": "₹2.5 लाख से कम" }, "keywords": ["below", "2.5", "कम"] },
+        { "id": "2_5_to_5l", "icon": "payments", "tone": "primary", "label": { "en": "Rs. 2.5 to 5 Lakh", "hi": "₹2.5 से 5 लाख" }, "keywords": ["2.5", "5"] },
+        { "id": "gt_5l", "icon": "trending_up", "tone": "neutral", "label": { "en": "Above Rs. 5 Lakh", "hi": "₹5 लाख से ज़्यादा" }, "keywords": ["above", "ज़्यादा"] }
+      ]
+    },
+    {
+      "id": "has_bank",
+      "prompt": { "en": "Do you have a bank account?", "hi": "क्या आपके पास बैंक खाता है?" },
+      "options": [
+        { "id": "yes", "icon": "account_balance", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "link_off", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    },
+    {
+      "id": "has_aadhaar",
+      "prompt": { "en": "Do you have an Aadhaar card?", "hi": "क्या आपके पास आधार कार्ड है?" },
+      "options": [
+        { "id": "yes", "icon": "badge", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "cancel", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    }
+  ],
+  "health": [
+    {
+      "id": "age_group",
+      "prompt": { "en": "Who is this health support for?", "hi": "यह स्वास्थ्य सहायता किसके लिए है?" },
+      "options": [
+        { "id": "family", "icon": "family_restroom", "tone": "match", "label": { "en": "Whole family", "hi": "पूरे परिवार के लिए" }, "keywords": ["family", "all", "परिवार"] },
+        { "id": "70_plus", "icon": "elderly", "tone": "primary", "label": { "en": "Senior (70+ years)", "hi": "बुज़ुर्ग (70+ वर्ष)" }, "keywords": ["70", "senior", "बुज़ुर्ग"] },
+        { "id": "mother", "icon": "pregnant_woman", "tone": "primary", "label": { "en": "Expectant mother", "hi": "गर्भवती महिला" }, "keywords": ["mother", "woman", "महिला"] }
+      ]
+    },
+    {
+      "id": "state",
+      "prompt": { "en": "Which state do you live in?", "hi": "आप किस राज्य में रहते हैं?" },
+      "options": [
+        { "id": "karnataka", "icon": "location_on", "tone": "primary", "label": { "en": "Karnataka", "hi": "कर्नाटक" }, "keywords": ["karnataka", "कर्नाटक"] },
+        { "id": "uttar_pradesh", "icon": "location_on", "tone": "primary", "label": { "en": "Uttar Pradesh", "hi": "उत्तर प्रदेश" }, "keywords": ["uttar pradesh", "up", "उत्तर प्रदेश"] },
+        { "id": "maharashtra", "icon": "location_on", "tone": "primary", "label": { "en": "Maharashtra", "hi": "महाराष्ट्र" }, "keywords": ["maharashtra", "महाराष्ट्र"] },
+        { "id": "other", "icon": "public", "tone": "neutral", "label": { "en": "Other state", "hi": "अन्य राज्य" }, "keywords": ["other", "अन्य"] }
+      ]
+    },
+    {
+      "id": "income_band",
+      "prompt": { "en": "What is your yearly family income?", "hi": "आपके परिवार की सालाना आय कितनी है?" },
+      "options": [
+        { "id": "lt_2_5l", "icon": "savings", "tone": "match", "label": { "en": "Below Rs. 2.5 Lakh", "hi": "₹2.5 लाख से कम" }, "keywords": ["below", "2.5", "कम"] },
+        { "id": "2_5_to_5l", "icon": "payments", "tone": "primary", "label": { "en": "Rs. 2.5 to 5 Lakh", "hi": "₹2.5 से 5 लाख" }, "keywords": ["2.5", "5"] },
+        { "id": "gt_5l", "icon": "trending_up", "tone": "neutral", "label": { "en": "Above Rs. 5 Lakh", "hi": "₹5 लाख से ज़्यादा" }, "keywords": ["above", "ज़्यादा"] }
+      ]
+    },
+    {
+      "id": "has_bank",
+      "prompt": { "en": "Do you have a bank account?", "hi": "क्या आपके पास बैंक खाता है?" },
+      "options": [
+        { "id": "yes", "icon": "account_balance", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "link_off", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    },
+    {
+      "id": "has_aadhaar",
+      "prompt": { "en": "Do you have an Aadhaar card?", "hi": "क्या आपके पास आधार कार्ड है?" },
+      "options": [
+        { "id": "yes", "icon": "badge", "tone": "match", "label": { "en": "Yes", "hi": "हाँ" }, "keywords": ["yes", "हाँ"] },
+        { "id": "no", "icon": "cancel", "tone": "neutral", "label": { "en": "No", "hi": "नहीं" }, "keywords": ["no", "नहीं"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-status-match: #146C2E;
+  --color-status-match-container: #E6F4EA;
+  --color-on-status-match-container: #0D4D20;
+  --color-status-partial: #8A5300;
+  --color-status-partial-container: #FEF3C7;
+  --color-on-status-partial-container: #6B3F00;
+  --color-status-paper: #B43E00;
+  --color-status-paper-container: #FFEDD5;
+  --color-on-status-paper-container: #7C2D12;
+
+  --color-light-primary: #002757;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0F3D7A;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #3A4760;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D7E2FF;
+  --color-light-on-secondary-container: #001B3F;
+  --color-light-tertiary: #733507;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEDE5;
+  --color-light-on-tertiary-container: #532200;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFFFFF;
+  --color-light-on-background: #1A1B20;
+  --color-light-surface: #FFFFFF;
+  --color-light-surface-dim: #E2E2E8;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F4F6FA;
+  --color-light-surface-container: #EAEEF5;
+  --color-light-surface-container-high: #DFE5F0;
+  --color-light-surface-container-highest: #D5DCEB;
+  --color-light-on-surface: #1A1B20;
+  --color-light-surface-variant: #DFE2EE;
+  --color-light-on-surface-variant: #2D3039;
+  --color-light-outline: #5B5E68;
+  --color-light-outline-variant: #B8C0D0;
+  --color-light-inverse-surface: #2F3035;
+  --color-light-inverse-on-surface: #F1F0F6;
+  --color-light-inverse-primary: #ABC7FF;
+
+  --font-display: "Alata", "Noto Sans Devanagari", sans-serif;
+  --font-headline: "Alata", "Noto Sans Devanagari", sans-serif;
+  --font-title: "Instrument Sans", "Noto Sans Devanagari", sans-serif;
+  --font-body: "Instrument Sans", "Noto Sans Devanagari", sans-serif;
+  --font-label: "Instrument Sans", "Noto Sans Devanagari", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --spacing-touch-min: 56px;
+  --spacing-mic-btn: 76px;
+}
+
+@layer base {
+  body {
+    font-family: "Instrument Sans", "Noto Sans Devanagari", sans-serif;
+    background-color: #FFFFFF;
+    color: #1A1B20;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

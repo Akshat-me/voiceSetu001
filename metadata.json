@@ -1,0 +1,6 @@
+{
+  "name": "VoiceSetu",
+  "description": "Voice-first bilingual citizen assistant for discovering government schemes, checking documents, filling forms, and tracking deadlines.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
